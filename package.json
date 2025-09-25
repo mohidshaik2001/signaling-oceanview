@@ -1,0 +1,21 @@
+{
+  "name": "signaling-server",
+  "version": "1.0.0",
+  "description": "signaling server ocean view",
+  "license": "ISC",
+  "author": "mohidshaik",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon -r dotenv/config --experimental-json-modules server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "install": "^0.13.0",
+    "nodemon": "^3.1.10",
+    "ws": "^8.18.3"
+  }
+}

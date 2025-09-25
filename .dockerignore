@@ -1,0 +1,33 @@
+# Node.js dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment files (optional: if you copy .env.production separately)
+.env
+.env.local
+.env.development
+.env.test
+
+# VSCode settings
+.vscode
+
+# Git
+.git
+.gitignore
+
+# Logs
+logs
+*.log
+*.pid
+
+# Build / cache folders
+dist
+build
+.cache
+
+# OS files
+.DS_Store
+Thumbs.db
